@@ -1,0 +1,21 @@
+{
+	"name": "LS_ONPREMSRV",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "SQLDBA",
+			"database": "AdventureWorksLT2017",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "syed",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI4NzczNTMzOS1mZmFhLTRkNmMtODExOS0zNTJkZWJhNmU3ZDMiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "MYSHIR",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
