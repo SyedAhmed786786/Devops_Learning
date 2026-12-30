@@ -1,0 +1,13 @@
+{
+	"name": "ds_onpremsqlserver",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_cp_addresstbl_sqldb_to_adls2",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

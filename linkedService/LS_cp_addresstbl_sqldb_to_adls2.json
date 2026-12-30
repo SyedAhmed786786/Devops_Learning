@@ -1,0 +1,29 @@
+{
+	"name": "LS_cp_addresstbl_sqldb_to_adls2",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"description": "we are going to copy only the address table  ",
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "SQLDBA",
+			"database": "AdventureWorksLT2017",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "syed",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_AzureKeyVault_Connect_to_sqldb",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "password"
+			}
+		},
+		"connectVia": {
+			"referenceName": "MYSHIR",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"name": "adf-proj0-1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "swedencentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "333b5c7d-eab6-476f-9d76-55f847c347a2",
+		"tenantId": "c933a621-7ee6-4d23-b183-5879f48566b9"
+	}
+}
